@@ -1,0 +1,27 @@
+name: Archive checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify archive integrity
+        run: python -B -S scripts/check_integrity.py
+      - name: Check archived results and split manifests
+        run: python -B -S scripts/audit_splits_and_metrics.py
+      - name: Install NumPy for binary index checks
+        run: python -m pip install "numpy>=1.26,<3"
+      - name: Check frozen binary row indices
+        run: python -B scripts/audit_splits_and_metrics.py --check-npz
+      - name: Regenerate numeric tables and vector figures
+        run: |
+          python -B -S scripts/reproduce_tables.py
+          python -B -S scripts/reproduce_figures.py
