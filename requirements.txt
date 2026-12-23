@@ -1,0 +1,11 @@
+# Recorded online timing / Tier 1 and Tier 2 environment (S5).
+# Python 3.14.2, Windows 11.
+# Quick start: Python 3.10+ (NumPy for --check-npz).
+numpy==2.4.0
+scipy==1.17.0
+pandas==3.0.0
+numba==0.64.0
+matplotlib==3.10.8
+joblib==1.5.3
+scikit-learn==1.8.0
+threadpoolctl==3.6.0

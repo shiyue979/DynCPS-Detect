@@ -1,0 +1,37 @@
+# Python and environment artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local raw data and excluded generated artifacts (keep the data placement guide)
+/generated/
+/data/*
+!/data/README.md
+**/work/
+**/cache/
+**/models/
+**/checkpoints/
+*.pcap
+*.pcapng
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.pickle
+*.zip
+*.log
+
+# Local editors, OS files, and internal reports
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+ARTIFACT-01_Audit_Report.md

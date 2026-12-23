@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite DynCPS-Detect if you use this research artifact."
+title: "DynCPS-Detect: Decoupling Event Discovery and Sustained Attack Assessment in Smart Grids"
+type: software
+license: MIT
+authors:
+  - given-names: Shiyue
+    family-names: Tang
+    affiliation: Xiamen University Malaysia
+    orcid: https://orcid.org/0009-0002-9137-0236
+  - given-names: Jing
+    family-names: Li
+    affiliation: Xiamen University Malaysia
+    orcid: https://orcid.org/0000-0002-8235-9038
