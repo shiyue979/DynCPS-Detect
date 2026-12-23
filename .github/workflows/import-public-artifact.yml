@@ -1,0 +1,56 @@
+name: One-time verified artifact import
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and restore the authorized public archive
+        run: |
+          python - <<'PY'
+          import hashlib
+          import pathlib
+          import subprocess
+          import zipfile
+          archive = pathlib.Path('DynCPS-Detect_GitHub_Public.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == 'a7d2fb6333833f67feff152b3af2722be05156f0febb3ce6e19287b9670ce350', 'Unexpected archive digest'
+          temp_workflow = '.github/workflows/import-public-artifact.yml'
+          final_workflow = '.github/workflows/archive-check.yml'
+          with zipfile.ZipFile(archive) as z:
+              names = z.namelist()
+              assert len(names) == len(set(names)) == 92 and z.testzip() is None
+              for name in names:
+                  p = pathlib.PurePosixPath(name)
+                  assert not p.is_absolute() and '..' not in p.parts and '.git' not in p.parts and not name.endswith('/')
+              data = {name: z.read(name) for name in names}
+          manifest = dict((name, digest) for digest, name in (line.split('  ', 1) for line in data['SHA256SUMS.txt'].decode().splitlines()))
+          assert set(manifest) == set(data) - {'SHA256SUMS.txt'} and len(manifest) == 91
+          for name, digest in manifest.items():
+              assert hashlib.sha256(data[name]).hexdigest() == digest, name
+          tracked = set(subprocess.check_output(['git','ls-files','-z']).decode().rstrip('\0').split('\0'))
+          assert tracked == {name for name in names if '/' not in name} | {archive.name, temp_workflow}, 'Unexpected repository contents; stopped before changes'
+          for name, content in data.items():
+              if name == final_workflow:
+                  continue
+              p = pathlib.Path(name)
+              p.parent.mkdir(parents=True, exist_ok=True)
+              p.write_bytes(content)
+          archive.unlink()
+          subprocess.run(['git','add','-A'], check=True)
+          staged = set(subprocess.check_output(['git','ls-files','-z']).decode().rstrip('\0').split('\0'))
+          assert staged == (set(data) - {final_workflow}) | {temp_workflow}, 'Unexpected staged file inventory'
+          for name, content in data.items():
+              if name != final_workflow:
+                  assert subprocess.check_output(['git','show',':'+name]) == content, name
+          print('PASS: all 92 source archive files and all 91 imported file bytes verified; final read-only CI file will be added by the repository owner.')
+          PY
+      - name: Commit only the verified public files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import verified public research artifact'
+          git push origin HEAD:main
