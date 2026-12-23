@@ -1,0 +1,400 @@
+{
+  "source": {
+    "archive": "sherlock_v3/03-Rural.zip",
+    "md5": "0cc7807bd5a76ea5bc85a1da6fd6c061",
+    "size": 1866012065,
+    "static_members_sha256": {
+      "data-point-map.json": "03894bdf4e578a56639eee9dfcf2ad39f735c4d7f7310eaccdb78d62e2bf529f",
+      "docs/network.svg": "dab916153ec643d45e6d516223a2dd2da6875fff2b8ce6cbb05620b7eb0896c7",
+      "docs/power-grid.svg": "2a362053c5420f49755d8576481e92c09c673569f68e6c610b39557310122e31"
+    },
+    "frozen_slots": 1894,
+    "typed_point_rows": 1896,
+    "semantic_types": 47,
+    "content_slots": {
+      "A": 880,
+      "B": 1036
+    },
+    "periodic_candidates": {
+      "A": 1050,
+      "B": 1050
+    },
+    "independent_normal_available": false,
+    "attack_performance_evaluated": false
+  },
+  "sha256": "eb1511a31f2d49cad8b115a3517308313f57d63de9bce63837e2f231cb33f9a4",
+  "members": {
+    "03-Rural/": [
+      0,
+      0
+    ],
+    "03-Rural/ipal/": [
+      0,
+      0
+    ],
+    "03-Rural/raw/": [
+      0,
+      0
+    ],
+    "03-Rural/test.n402.state.gz": [
+      580136239,
+      2843700359
+    ],
+    "03-Rural/ipal/test/": [
+      0,
+      0
+    ],
+    "03-Rural/ipal/rules.py": [
+      219188,
+      2988465889
+    ],
+    "03-Rural/raw/test/": [
+      0,
+      0
+    ],
+    "03-Rural/ipal/test/initial_state.json": [
+      70743,
+      2070327912
+    ],
+    "03-Rural/ipal/test/events.json": [
+      8255,
+      746778935
+    ],
+    "03-Rural/raw/test/pcap/": [
+      0,
+      0
+    ],
+    "03-Rural/raw/test/control-center.zip": [
+      150995351,
+      3029598239
+    ],
+    "03-Rural/raw/test/sherlock-config.yml": [
+      24465,
+      1032498436
+    ],
+    "03-Rural/raw/test/docs/": [
+      0,
+      0
+    ],
+    "03-Rural/raw/test/events.jsonl": [
+      2863490,
+      3109707276
+    ],
+    "03-Rural/raw/test/log/": [
+      0,
+      0
+    ],
+    "03-Rural/raw/test/data-point-map.json": [
+      536292,
+      246181456
+    ],
+    "03-Rural/raw/test/physical.zip": [
+      1011297739,
+      2236620969
+    ],
+    "03-Rural/raw/test/pcap/switch-n402-pcap-mir2.pcap": [
+      310813770,
+      802083616
+    ],
+    "03-Rural/raw/test/pcap/switch-n468-pcap-mir3.pcap": [
+      62952066,
+      4157781631
+    ],
+    "03-Rural/raw/test/pcap/switch-n502-pcap-mir4.pcap": [
+      46949838,
+      2040869932
+    ],
+    "03-Rural/raw/test/pcap/switch-n493-pcap-mir4.pcap": [
+      74483016,
+      3174569686
+    ],
+    "03-Rural/raw/test/pcap/switch-n484-pcap-mir4.pcap": [
+      66816694,
+      1085430208
+    ],
+    "03-Rural/raw/test/pcap/switch-n403-pcap-mir5.pcap": [
+      18077652,
+      2872027431
+    ],
+    "03-Rural/raw/test/pcap/switch-n472-pcap-mir4.pcap": [
+      64143460,
+      2376093951
+    ],
+    "03-Rural/raw/test/pcap/switch-n477-pcap-mir3.pcap": [
+      72874454,
+      2637852951
+    ],
+    "03-Rural/raw/test/docs/combined.svg": [
+      1886667,
+      3210729936
+    ],
+    "03-Rural/raw/test/docs/combined.pdf": [
+      2314465,
+      1217200466
+    ],
+    "03-Rural/raw/test/docs/network.svg": [
+      550666,
+      2619672112
+    ],
+    "03-Rural/raw/test/docs/power-grid.pdf": [
+      162874,
+      3176018633
+    ],
+    "03-Rural/raw/test/docs/network.pdf": [
+      2160960,
+      2670545327
+    ],
+    "03-Rural/raw/test/docs/power-grid.svg": [
+      1220973,
+      1919335645
+    ],
+    "03-Rural/raw/test/log/rtu-n108-rtu-service.log": [
+      3204,
+      410387362
+    ],
+    "03-Rural/raw/test/log/rtu-n135-rtu-service.log": [
+      2970,
+      84628565
+    ],
+    "03-Rural/raw/test/log/rtu-n111-rtu-service.log": [
+      2970,
+      845085811
+    ],
+    "03-Rural/raw/test/log/rtu-n156-rtu-service.log": [
+      2973,
+      2147415217
+    ],
+    "03-Rural/raw/test/log/rtu-n123-rtu-service.log": [
+      9197,
+      2146242293
+    ],
+    "03-Rural/raw/test/log/rtu-n159-rtu-service.log": [
+      3174,
+      3695871088
+    ],
+    "03-Rural/raw/test/log/rtu-n140-rtu-service.log": [
+      2740,
+      1209209224
+    ],
+    "03-Rural/raw/test/log/rtu-n107-rtu-service.log": [
+      4069,
+      1008176816
+    ],
+    "03-Rural/raw/test/log/rtu-n147-rtu-service.log": [
+      3174,
+      2743554068
+    ],
+    "03-Rural/raw/test/log/rtu-n119-rtu-service.log": [
+      2970,
+      1165091623
+    ],
+    "03-Rural/raw/test/log/rtu-n124-rtu-service.log": [
+      9376,
+      3717494904
+    ],
+    "03-Rural/raw/test/log/rtu-n151-rtu-service.log": [
+      3177,
+      942957282
+    ],
+    "03-Rural/raw/test/log/mtu-n1-vcc-service.log": [
+      36692770,
+      1423869971
+    ],
+    "03-Rural/raw/test/log/rtu-n116-rtu-service.log": [
+      3132,
+      798898376
+    ],
+    "03-Rural/raw/test/log/rtu-n132-rtu-service.log": [
+      2970,
+      3188461471
+    ],
+    "03-Rural/raw/test/log/rtu-n148-rtu-service.log": [
+      3173,
+      2172123474
+    ],
+    "03-Rural/raw/test/log/rtu-n146-rtu-service.log": [
+      2970,
+      3953557193
+    ],
+    "03-Rural/raw/test/log/rtu-n101-rtu-service.log": [
+      2739,
+      471457367
+    ],
+    "03-Rural/raw/test/log/rtu-n118-rtu-service.log": [
+      2889,
+      3498668048
+    ],
+    "03-Rural/raw/test/log/rtu-n125-rtu-service.log": [
+      3215,
+      3428319292
+    ],
+    "03-Rural/raw/test/log/rtu-n117-rtu-service.log": [
+      24916,
+      750735762
+    ],
+    "03-Rural/raw/test/log/rtu-n150-rtu-service.log": [
+      2973,
+      1792205599
+    ],
+    "03-Rural/raw/test/log/rtu-n149-rtu-service.log": [
+      2973,
+      1411635656
+    ],
+    "03-Rural/raw/test/log/rtu-n133-rtu-service.log": [
+      3663,
+      4191858015
+    ],
+    "03-Rural/raw/test/log/rtu-n109-rtu-service.log": [
+      3175,
+      132042440
+    ],
+    "03-Rural/raw/test/log/rtu-n134-rtu-service.log": [
+      2970,
+      927362148
+    ],
+    "03-Rural/raw/test/log/rtu-n157-rtu-service.log": [
+      2973,
+      4256834733
+    ],
+    "03-Rural/raw/test/log/rtu-n110-rtu-service.log": [
+      3014,
+      3254905673
+    ],
+    "03-Rural/raw/test/log/rtu-n158-rtu-service.log": [
+      3054,
+      1772142670
+    ],
+    "03-Rural/raw/test/log/rtu-n122-rtu-service.log": [
+      2970,
+      2896730147
+    ],
+    "03-Rural/raw/test/log/rtu-n106-rtu-service.log": [
+      4598,
+      2442596390
+    ],
+    "03-Rural/raw/test/log/rtu-n141-rtu-service.log": [
+      2944,
+      430733657
+    ],
+    "03-Rural/raw/test/log/rtu-n127-rtu-service.log": [
+      9821,
+      1623897022
+    ],
+    "03-Rural/raw/test/log/rtu-n160-rtu-service.log": [
+      2573,
+      4183193148
+    ],
+    "03-Rural/raw/test/log/rtu-n144-rtu-service.log": [
+      9639,
+      3076844166
+    ],
+    "03-Rural/raw/test/log/rtu-n103-rtu-service.log": [
+      2645,
+      830186454
+    ],
+    "03-Rural/raw/test/log/rtu-n131-rtu-service.log": [
+      3318,
+      330834948
+    ],
+    "03-Rural/raw/test/log/rtu-n115-rtu-service.log": [
+      3269,
+      57872787
+    ],
+    "03-Rural/raw/test/log/rtu-n128-rtu-service.log": [
+      3215,
+      3576264618
+    ],
+    "03-Rural/raw/test/log/rtu-n152-rtu-service.log": [
+      9379,
+      3279482521
+    ],
+    "03-Rural/raw/test/log/rtu-n155-rtu-service.log": [
+      2973,
+      3777958606
+    ],
+    "03-Rural/raw/test/log/rtu-n112-rtu-service.log": [
+      12288,
+      619021255
+    ],
+    "03-Rural/raw/test/log/mtu-n1-ccx-service.log": [
+      254081,
+      1522820026
+    ],
+    "03-Rural/raw/test/log/rtu-n136-rtu-service.log": [
+      6739,
+      2006023152
+    ],
+    "03-Rural/raw/test/log/rtu-n104-rtu-service.log": [
+      3375,
+      563440290
+    ],
+    "03-Rural/raw/test/log/rtu-n139-rtu-service.log": [
+      3308,
+      2866554275
+    ],
+    "03-Rural/raw/test/log/rtu-n143-rtu-service.log": [
+      18000,
+      2002653887
+    ],
+    "03-Rural/raw/test/log/rtu-n120-rtu-service.log": [
+      3174,
+      3612329886
+    ],
+    "03-Rural/raw/test/log/rtu-n113-rtu-service.log": [
+      3174,
+      3330919388
+    ],
+    "03-Rural/raw/test/log/rtu-n154-rtu-service.log": [
+      3177,
+      1591980685
+    ],
+    "03-Rural/raw/test/log/rtu-n137-rtu-service.log": [
+      2941,
+      3115414074
+    ],
+    "03-Rural/raw/test/log/rtu-n142-rtu-service.log": [
+      3054,
+      138526486
+    ],
+    "03-Rural/raw/test/log/rtu-n105-rtu-service.log": [
+      3459,
+      1887379669
+    ],
+    "03-Rural/raw/test/log/rtu-n138-rtu-service.log": [
+      12806,
+      1121857586
+    ],
+    "03-Rural/raw/test/log/rtu-n121-rtu-service.log": [
+      3174,
+      1824768548
+    ],
+    "03-Rural/raw/test/log/rtu-n126-rtu-service.log": [
+      3318,
+      3304379859
+    ],
+    "03-Rural/raw/test/log/rtu-n102-rtu-service.log": [
+      2739,
+      3157541574
+    ],
+    "03-Rural/raw/test/log/rtu-n145-rtu-service.log": [
+      7913,
+      1706276866
+    ],
+    "03-Rural/raw/test/log/rtu-n130-rtu-service.log": [
+      2973,
+      3822975541
+    ],
+    "03-Rural/raw/test/log/rtu-n153-rtu-service.log": [
+      3177,
+      3345026725
+    ],
+    "03-Rural/raw/test/log/rtu-n114-rtu-service.log": [
+      3174,
+      3220140331
+    ],
+    "03-Rural/raw/test/log/rtu-n129-rtu-service.log": [
+      9764,
+      4050628579
+    ]
+  }
+}

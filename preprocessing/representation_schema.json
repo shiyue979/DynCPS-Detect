@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "scene",
+    "run",
+    "time_s",
+    "row0",
+    "source",
+    "devices",
+    "channels",
+    "relations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0-candidate"
+    },
+    "scene": {
+      "type": "string"
+    },
+    "run": {
+      "type": "string"
+    },
+    "time_s": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "row0": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "source": {
+      "type": "string"
+    },
+    "devices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "scene",
+          "id",
+          "domain",
+          "local_id",
+          "type",
+          "label",
+          "sources",
+          "runs"
+        ],
+        "properties": {
+          "scene": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "domain": {
+            "enum": [
+              "physical",
+              "communication"
+            ]
+          },
+          "local_id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "runs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "channels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "channel_id",
+          "device_id",
+          "semantic_id",
+          "raw_field",
+          "ioa_candidates",
+          "value",
+          "state",
+          "observation_source",
+          "receive_time",
+          "source_time",
+          "update",
+          "quality",
+          "session_id"
+        ],
+        "properties": {
+          "channel_id": {
+            "type": "string"
+          },
+          "device_id": {
+            "type": "string"
+          },
+          "semantic_id": {
+            "type": "string"
+          },
+          "raw_field": {
+            "type": "string"
+          },
+          "ioa_candidates": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "value": {
+            "type": [
+              "number",
+              "boolean",
+              "null"
+            ]
+          },
+          "state": {
+            "enum": [
+              "schema_only",
+              "snapshot_value",
+              "no_observation",
+              "not_applicable",
+              "received",
+              "held",
+              "unconfirmed_semantics"
+            ]
+          },
+          "observation_source": {
+            "type": "string"
+          },
+          "receive_time": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "source_time": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "update": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "quality": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "session_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "family",
+          "endpoints",
+          "source",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "family": {
+            "type": "string"
+          },
+          "endpoints": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "source": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": false
+}

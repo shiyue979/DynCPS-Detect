@@ -1,0 +1,29 @@
+{
+  "version": "DynCPS-Detect dual RC1, pending Claire",
+  "tier1": "v1.0.0 receiver M1 & P2-SC OR global15",
+  "tier2": [
+    "A1 priority",
+    "BRF30 fallback"
+  ],
+  "mirror": {
+    "M0": "clean",
+    "M1": "loss25 paired 11 23 37 53 71",
+    "M2": "clean full-span mirror off",
+    "M3": "same M1 full-span mirror off",
+    "off": "unavailable F, /3, keep deployed cuts, receiver and notification unaffected",
+    "control": "BR30 /3 separate training OOF C1, adaptive counterpart same derivation"
+  },
+  "cut": "EE strict >, reference >; oracle >= only offline",
+  "cache": "exact solve per visible mask and target, session-local",
+  "scope": [
+    "01",
+    "02"
+  ],
+  "forbidden": [
+    "VAL-01",
+    "03",
+    "routing",
+    "tuning",
+    "training"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "project": "DynCPS-Detect",
+  "description": "Frozen random seeds and protocol parameters verified from archived configs and source code.",
+  "seeds": {
+    "outer_fold_grouping": {
+      "value": 81407,
+      "source": "configs/boundary_config.json (HOW-S10/boundary_config.json)"
+    },
+    "reporting_clock_calibration": {
+      "fit": 12097,
+      "bank": 12109,
+      "calibration": 12121,
+      "source": "src/dual_clock/clock_rural.py (VAL-02/clock.py) & src/evidence_contract/evidence.py (HOW-S01/evidence.py)"
+    },
+    "block_packet_loss_evaluation": {
+      "values": [11, 23, 37, 53, 71],
+      "loss_rates": [0.25, 0.75],
+      "source": "configs/protocol_01_02.json (HOW-S10/F/protocol.json) & baselines/baseline_configs.json (VAL-01/results/Run_config.json)"
+    },
+    "jitter_evaluation": {
+      "value": 26091,
+      "source": "baselines/baseline_configs.json (VAL-01/results/Run_config.json)"
+    }
+  },
+  "guard_windows": {
+    "pre_guard_seconds": 209,
+    "post_guard_seconds": 10,
+    "history_points": 30,
+    "feature_history_seconds": 180,
+    "routine_warmup_seconds": 53,
+    "delivery_edge_seconds": 10,
+    "sustained_after_seconds": 120,
+    "outer_folds": 6,
+    "inner_folds": 3
+  }
+}

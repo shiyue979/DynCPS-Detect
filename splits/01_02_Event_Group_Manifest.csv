@@ -1,0 +1,68 @@
+﻿site,group_id,event_id,class_name,sustained_s,group_start_row,group_stop_row_exclusive,protected_left,protected_right_exclusive,k4_fold,k5_fold,k6_fold,recommended_fold
+01-Basic,G01,0,Industroyer,60,0,5131,4076,4538,2,2,2,2
+01-Basic,G02,1,DriftOff,367,5131,7091,5724,6460,4,4,1,1
+01-Basic,G03,2,Industroyer,50,7091,8945,7723,8188,4,3,4,4
+01-Basic,G04,3 (benign event),Benign,0,8945,10618,9703,9953,3,3,5,5
+01-Basic,G05,4,Control&Freeze,241,10618,13254,11284,11995,3,5,5,5
+01-Basic,G06,5 (benign event),Benign,0,13254,14839,14513,14803,1,4,6,6
+01-Basic,G07,6,ArpSpoof,6,14839,16385,14875,15250,4,1,4,4
+01-Basic,G08,7,Industroyer,65,16385,18784,17520,18041,1,4,6,6
+01-Basic,G09,8 (benign event),Benign,0,18784,20219,19528,19785,3,1,2,2
+01-Basic,G10,9,DriftOff,374,20219,21862,20654,21397,3,5,3,3
+01-Basic,G11,10,Control&Freeze,431,21862,23615,22328,23232,4,4,6,6
+01-Basic,G12,11,Industroyer,61,23615,24889,23999,24466,3,5,1,1
+01-Basic,G13,12 (benign event),Benign,0,24889,26014,25313,25563,4,3,5,5
+01-Basic,G14,13,Control&Freeze,238,26014,27785,26465,27190,1,3,1,1
+01-Basic,G15,14,DriftOff,474,27785,29266,28380,29223,1,1,4,4
+01-Basic,G16,15,Industroyer,57,29266,30189,29310,29824,4,5,5,5
+01-Basic,G17,16 (benign event),Benign,0,30189,31100,30554,30804,4,5,1,1
+01-Basic,G18,17,Control&Freeze,211,31100,32695,31396,32062,3,1,3,3
+01-Basic,G19,18,Industroyer,52,32695,34503,33329,33750,2,1,3,3
+01-Basic,G20,19,ArpSpoof,8,34503,35846,35257,35634,1,3,6,6
+01-Basic,G21,20,Control&Freeze,441,35846,37153,36059,36914,2,2,2,2
+01-Basic,G22,21 (benign event),Benign,0,37153,37686,37392,37642,4,1,4,4
+01-Basic,G23,22,Industroyer,58,37686,38396,37731,38209,1,2,2,2
+01-Basic,G24,23,DriftOff,378,38396,39571,38584,39331,2,3,5,5
+01-Basic,G25,24 (benign event),Benign,0,39571,40712,39812,40062,1,4,1,1
+01-Basic,G26,25 (benign event),Benign,0,40712,42205,41362,41888,2,2,3,3
+01-Basic,G26,26 (benign event),Benign,0,40712,42205,41362,41888,2,2,3,3
+01-Basic,G27,27 (benign event),Benign,0,42205,43204,42523,42817,3,5,4,4
+02-Semiurban,G01,0,ArpSpoof,16,0,1665,1195,1580,1,5,6,6
+02-Semiurban,G02,1,Control&Freeze,238,1665,2693,1750,2387,4,2,5,5
+02-Semiurban,G03,2,Industroyer,62,2693,3837,3000,3461,1,5,3,3
+02-Semiurban,G04,3 (benign event),Benign,0,3837,5721,4214,5187,4,2,4,4
+02-Semiurban,G04,4,ArpSpoof,33,3837,5721,4214,5187,4,2,4,4
+02-Semiurban,G05,5 (benign event),Benign,0,5721,6874,6255,6539,1,1,3,3
+02-Semiurban,G06,6,DriftOff,366,6874,8473,7209,7944,4,2,5,5
+02-Semiurban,G07,7,Control&Freeze,559,8473,10886,9003,10532,2,3,3,3
+02-Semiurban,G07,8,DriftOff,375,8473,10886,9003,10532,2,3,3,3
+02-Semiurban,G08,9 (benign event),Benign,0,10886,11899,11241,11491,4,1,3,3
+02-Semiurban,G09,10,Industroyer,51,11899,13151,12307,12758,2,5,2,2
+02-Semiurban,G10,11,ArpSpoof,4,13151,14138,13544,13917,4,4,3,3
+02-Semiurban,G11,12,DriftOff,475,14138,15261,14360,15204,1,5,4,4
+02-Semiurban,G12,13 (benign event),Benign,0,15261,16126,15319,15569,1,4,4,4
+02-Semiurban,G13,14,Control&Freeze,436,16126,18170,16684,17951,1,1,6,6
+02-Semiurban,G13,15,Control&Freeze,206,16126,18170,16684,17951,1,1,6,6
+02-Semiurban,G14,16,DriftOff,376,18170,19226,18389,19134,1,5,1,1
+02-Semiurban,G15,17,ArpSpoof,2,19226,19839,19319,19690,3,3,2,2
+02-Semiurban,G16,18,Control&Freeze,439,19839,21273,19989,20829,3,4,4,4
+02-Semiurban,G17,19,DriftOff,475,21273,22747,21717,22561,2,1,1,1
+02-Semiurban,G18,20 (benign event),Benign,0,22747,23422,22933,23185,4,5,1,1
+02-Semiurban,G19,21,DriftOff,427,23422,24700,23659,24455,3,4,6,6
+02-Semiurban,G20,22,ArpSpoof,12,24700,25495,24946,25327,2,1,1,1
+02-Semiurban,G21,23,ArpSpoof,0,25495,26371,25663,26017,1,4,1,1
+02-Semiurban,G22,24,Industroyer,67,26371,27298,26725,27192,1,4,5,5
+02-Semiurban,G23,25,Industroyer,61,27298,28120,27405,27835,3,1,3,3
+02-Semiurban,G24,26 (benign event),Benign,0,28120,29013,28406,28672,2,2,6,6
+02-Semiurban,G25,27,DriftOff,369,29013,30837,29355,30093,3,3,5,5
+02-Semiurban,G26,28 (benign event),Benign,0,30837,32383,31582,31832,2,4,1,1
+02-Semiurban,G27,29,Industroyer,58,32383,33507,32935,33393,2,1,4,4
+02-Semiurban,G28,30,Industroyer,54,33507,34150,33622,34075,4,2,6,6
+02-Semiurban,G29,31,Industroyer,59,34150,34848,34225,34683,3,3,1,1
+02-Semiurban,G30,32,DriftOff,322,34848,35767,35013,35704,3,4,2,2
+02-Semiurban,G31,33 (benign event),Benign,0,35767,36999,35830,36080,3,5,6,6
+02-Semiurban,G32,34,DriftOff,820,36999,39792,37918,39443,4,2,2,2
+02-Semiurban,G32,35,Industroyer,101,36999,39792,37918,39443,4,2,2,2
+02-Semiurban,G33,36,Industroyer,74,39792,40769,40142,40615,2,3,5,5
+02-Semiurban,G34,37 (benign event),Benign,0,40769,41320,40924,41174,3,3,5,5
+02-Semiurban,G35,38 (benign event),Benign,0,41320,43207,41466,41716,3,3,2,2

@@ -1,0 +1,15 @@
+﻿type,01-Basic,02-Semiurban,03-Rural
+bus,15,178,99
+electrical_switch,32,360,204
+external_grid,1,1,1
+ied,0,0,0
+line,15,126,101
+load,18,122,96
+mtu,1,1,1
+network_switch,27,143,114
+router,6,6,7
+rtu,32,72,60
+server,0,3,0
+static_generator,13,123,102
+storage,2,114,90
+transformer,2,58,2

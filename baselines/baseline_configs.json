@@ -1,0 +1,103 @@
+{
+  "protocol_sha256": "6909113a6b7fc5ba7df7a7964d8ab604243bfababaaf19d1e99c38361e2360a3",
+  "frozen": "DynCPS-Detect Dual-Tier RC1",
+  "sites": [
+    "01",
+    "02"
+  ],
+  "folds": [
+    6,
+    3
+  ],
+  "loss_seeds": [
+    11,
+    23,
+    37,
+    53,
+    71
+  ],
+  "loss": [
+    0.25,
+    0.75
+  ],
+  "block_s": 60,
+  "delay_s": 5,
+  "jitter": 26091,
+  "oracle": [
+    0.001,
+    0.005,
+    0.01,
+    0.05,
+    0.1
+  ],
+  "normal_tail": [
+    0.01,
+    0.05
+  ],
+  "deglitch_s": 15,
+  "supervised": {
+    "seed": 42,
+    "batch": 256,
+    "lr": 0.002,
+    "adamw_decay": 0.0003,
+    "grad_norm": 1.0,
+    "input": 48,
+    "TabM_k": 32,
+    "TabM_epochs": 3,
+    "MLP_epochs": 12,
+    "hidden": [
+      256,
+      256,
+      256
+    ],
+    "dropout": 0.1,
+    "weight": "class equal, positive event equal",
+    "select": "first max mean inner sustained AUROC",
+    "native": ">=0.5",
+    "scaler_floor": [
+      1e-06,
+      0.01
+    ],
+    "clip": 12
+  },
+  "GeCo": {
+    "k": 0,
+    "fit": {
+      "01": [
+        209,
+        11535
+      ],
+      "02": [
+        59,
+        10816
+      ]
+    },
+    "readout": "max observed margin > 0",
+    "eps": 1e-10
+  },
+  "GDN": {
+    "dim": 64,
+    "window": 50,
+    "topk": 30,
+    "stride": 10,
+    "batch": 8,
+    "epochs": 5,
+    "lr": 0.001,
+    "seed": 5,
+    "smooth": 4,
+    "threads": 4,
+    "best_epoch": "last frozen fit epoch",
+    "abs_floor": 1e-08,
+    "rel_floor": 0.01,
+    "error_floor": 0.01,
+    "train_fraction": 0.8,
+    "nodes": [
+      259,
+      2104
+    ],
+    "inference_threads": [
+      2,
+      5
+    ]
+  }
+}

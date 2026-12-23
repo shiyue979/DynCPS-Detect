@@ -1,0 +1,214 @@
+{
+  "history_seconds": 209,
+  "source_index_sha256": "e25cd2227612f4a54fe2d46c07b90ac89a471ce9002e5034fa050622d8350003",
+  "baseline_sha256": "c4e613ce6e299bb549a4e2ab462ffa4c7b506d41a37cc9994c161dc87ae22523",
+  "boundary_config_sha256": "77dc288aa71c77fbea045d6c3f198448906b9d02a3281f3b3dd2328b05af7318",
+  "sites": {
+    "01-Basic": {
+      "sources": {
+        "test": {
+          "raw_events_sha256": "49793abc1464ac6583c9c3755ad0fd6adccb006895ed875fee78c5343ec4a0b0",
+          "source_members": {
+            "01-Basic/raw/test/pcap/switch-n302-pcap-mir2.pcap": {
+              "size": 60044856,
+              "crc32": "6ff203db"
+            },
+            "01-Basic/test.n302.state.gz": {
+              "size": 16918056,
+              "crc32": "35bb5022"
+            },
+            "01-Basic/raw/test/data-point-map.json": {
+              "size": 140817,
+              "crc32": "26290a39"
+            },
+            "01-Basic/raw/test/control-center.zip": {
+              "size": 34295514,
+              "crc32": "9881dcc1"
+            }
+          },
+          "sha256": {
+            "recording.json": "feb97867f4d38133bb5bf1df7004e816966c963c79e54bf1d76e97195e736d43",
+            "decisions_us.npy": "774239554057c8388bdab719c1babd29e298b21ea8d01954dd96bb3aebf421e9",
+            "labels_sidecar.json": "917f79884643dc3adb5d3e046ef4a0d893a711abfe66938af3ff983ae970ab82",
+            "channel_registry.json": "4fb48240dca1418302d7b454f260a0ebd8d81e63d9d7932764890d0d4e5471a3"
+          },
+          "decisions": 43204,
+          "boundary_disagreements": 17
+        },
+        "train": {
+          "raw_events_sha256": "2492c9a19ba35ed87689a870bd291b0746640be5d38fabe8b4098d2839a0bc9b",
+          "source_members": {
+            "01-Basic/raw/train/pcap/switch-n302-pcap-mir2.pcap": {
+              "size": 64197055,
+              "crc32": "55167e95"
+            },
+            "01-Basic/train.n302.state.gz": {
+              "size": 15497749,
+              "crc32": "e31e1eee"
+            },
+            "01-Basic/raw/train/data-point-map.json": {
+              "size": 140788,
+              "crc32": "b125d719"
+            },
+            "01-Basic/raw/train/control-center.zip": {
+              "size": 34791763,
+              "crc32": "8759be9b"
+            }
+          },
+          "sha256": {
+            "recording.json": "344bcf0cd87f93ce1c7af66fd08fc1879186f0704270d1760baa096b336cf260",
+            "decisions_us.npy": "2d769b0aab16c6cea16b225a7c9255f484d566b96c1e6355c9feeb8ec6b0062e",
+            "labels_sidecar.json": "4916e176b8c22b5d0e9ae4df279ea99a8bd60d4796c02f9e7c0fbbad9fe9e4e6",
+            "channel_registry.json": "4fb48240dca1418302d7b454f260a0ebd8d81e63d9d7932764890d0d4e5471a3"
+          },
+          "decisions": 43204,
+          "boundary_disagreements": 0,
+          "parameter_asset": "HOW-S01/results/01_local_Normal_Parameters.joblib",
+          "parameter_sha256": "760a261536098472a4fc54081f6e3c206dcff364a77f4bd72f606f56c2a43378",
+          "normal_roles": {
+            "fit": [
+              0,
+              11534
+            ],
+            "bank": [
+              11535,
+              23041
+            ],
+            "calibration": [
+              23042,
+              30241
+            ],
+            "confirmation": [
+              30242,
+              43203
+            ]
+          }
+        }
+      },
+      "outer_k": 6,
+      "inner_k": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "events": 18,
+      "sustained_events": 18,
+      "groups": 27,
+      "attack_groups": 18,
+      "sustained_groups": 18,
+      "sustained_s": 3572,
+      "roster": {
+        "Industroyer": 7,
+        "DriftOff": 4,
+        "Control&Freeze": 5,
+        "ArpSpoof": 2
+      }
+    },
+    "02-Semiurban": {
+      "sources": {
+        "test": {
+          "raw_events_sha256": "25a193508be6e35178bb0f7ea1e35b39af79e7d1cc05d9b34c6a0eaa953e89c2",
+          "source_members": {
+            "02-Semiurban/raw/test/pcap/switch-n406-pcap-mir2.pcap": {
+              "size": 482591285,
+              "crc32": "593c2221"
+            },
+            "02-Semiurban/test.n406.state.gz": {
+              "size": 1178254431,
+              "crc32": "e28dfdcc"
+            },
+            "02-Semiurban/raw/test/data-point-map.json": {
+              "size": 1030586,
+              "crc32": "fcc89870"
+            },
+            "02-Semiurban/raw/test/control-center.zip": {
+              "size": 291313028,
+              "crc32": "9bbe0f06"
+            }
+          },
+          "sha256": {
+            "recording.json": "89d1e8f0db41a9d50a3e75414a64d0e7f10976155bf96d8c139b0dee53ca8a38",
+            "decisions_us.npy": "a17dc1b01b34e0f82704f8210148962b768db7eecdbc7872e33b7154520f59f8",
+            "labels_sidecar.json": "3930d7a33de2ca18998915078e3709a2caf77170ac9d0dde04e69b932827e61c",
+            "channel_registry.json": "cf042be16282751b0dd9d69f933d9209a7ff7dfa1a48615455779c11347e963f"
+          },
+          "decisions": 43207,
+          "boundary_disagreements": 29
+        },
+        "train": {
+          "raw_events_sha256": "ec4f216593f136e931d3604f9daf744576c90ea45073cbd4396a13cbbb774306",
+          "source_members": {
+            "02-Semiurban/raw/train/pcap/switch-n406-pcap-mir2.pcap": {
+              "size": 512451104,
+              "crc32": "f8011a79"
+            },
+            "02-Semiurban/train.n406.state.gz": {
+              "size": 1188475434,
+              "crc32": "a140fc02"
+            },
+            "02-Semiurban/raw/train/data-point-map.json": {
+              "size": 1030552,
+              "crc32": "ecf84b5d"
+            },
+            "02-Semiurban/raw/train/control-center.zip": {
+              "size": 298434114,
+              "crc32": "7f13c070"
+            }
+          },
+          "sha256": {
+            "recording.json": "e9801b9f74c33109bdc9cbd87207a93c36293e9dfed984b718b22a5f21130ac3",
+            "decisions_us.npy": "5b6cedf09834375256bc0dd6f0022080ef73af7eca29ba70f747da2a75b34238",
+            "labels_sidecar.json": "557f98e06409c2e39c56f0ac9dec470de402a442ecde2e6376fd2ce318bf71fc",
+            "channel_registry.json": "cf042be16282751b0dd9d69f933d9209a7ff7dfa1a48615455779c11347e963f"
+          },
+          "decisions": 43207,
+          "boundary_disagreements": 0,
+          "parameter_asset": "TRANSFER-01/results/02_Normal_Parameters.joblib",
+          "parameter_sha256": "78dc7a13102ee4fc0796f9eb16e05f87b97cbd4080903994e6766fcedfba44c0",
+          "normal_roles": {
+            "fit": [
+              30,
+              10815
+            ],
+            "bank": [
+              10816,
+              16208
+            ],
+            "calibration": [
+              16209,
+              21602
+            ],
+            "confirmation": [
+              21662,
+              43205
+            ]
+          }
+        }
+      },
+      "outer_k": 6,
+      "inner_k": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "events": 29,
+      "sustained_events": 28,
+      "groups": 35,
+      "attack_groups": 26,
+      "sustained_groups": 25,
+      "sustained_s": 6537,
+      "roster": {
+        "ArpSpoof": 6,
+        "Control&Freeze": 5,
+        "Industroyer": 9,
+        "DriftOff": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "outer_candidates": [4, 5, 6],
+  "inner_candidates": [2, 3, 4],
+  "preferred_inner_folds": 3,
+  "outer_min_sustained_groups_preference": 3,
+  "sustained_after_seconds": 120,
+  "outer_target_clean_sustained_auroc": 0.700,
+  "history_points": 30,
+  "feature_history_seconds": 180,
+  "routine_warmup_seconds": 53,
+  "delivery_edge_seconds": 10,
+  "seed": 81407,
+  "outer_restarts": 192,
+  "inner_restarts": 48,
+  "scale_fractions": [0.5, 0.75, 1.0],
+  "scale_seeds": [83, 149, 263]
+}
